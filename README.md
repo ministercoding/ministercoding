@@ -17,6 +17,6 @@ I build open-source tools for Windows and experiment with local AI and computer 
 - **[Roulette Analyzer](https://github.com/ministercoding/AI-roulette-calculator)** explores screen capture, result recognition, and statistical visualization. The [version history](https://github.com/ministercoding/AI-roulette-calculator#version-history) follows the project from early OCR prototypes to the latest build.
 - **[Network SIR Simulation](https://github.com/ministercoding/Network-SIR-Simulation)** models how an infection spreads through a random network and plots how the numbers of susceptible, infected, and recovered nodes change over time.
 
-## 🌐 More projects
+## 🌐 Around the web
 
-[All repositories](https://github.com/ministercoding?tab=repositories)
+[CyberProtect](https://ministercreate.my.canva.site/) · [All repositories](https://github.com/ministercoding?tab=repositories)
